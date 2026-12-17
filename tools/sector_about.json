@@ -1,0 +1,147 @@
+{
+ "energy": {
+  "paras": [
+   "Botswana must urgently scale generation to meet energy needs driven by economic growth, industrialisation and economic diversification.",
+   "According to Botswana’s Integrated Resource Plan (IRP), the country’s current electricity demand stands at approximately 4.93 TWh, with demand projected to rise to 6.84 TWh by 2036 under baseline IRP assumptions.",
+   "However, to achieve the economic growth trajectory required for Botswana to reach high-income status by 2036, electricity consumption would need to expand at a compound annual growth rate (CAGR) of 6.1%, reaching around 9.24 TWh by that year. Meeting this higher demand scenario would require a dependable generation capacity of about 2,110 MW, factoring in peak demand and a 30% reserve margin to ensure reliability.",
+   "If Botswana pursues an energy mix comprising 50% renewable energy, the total installed capacity required would rise to approximately 4,200 MW, accounting for the variability and lower capacity factors associated with renewable generation sources such as solar and wind.",
+   "Over-reliance on coal exposes Botswana to supply, environmental, and market risks. Botswana’s power sector remains heavily dependent on coal, with approximately 90% of its electricity generated from coal-fired sources.",
+   "Despite this reliance, only about 400 MW is reliably produced domestically, compared to a national demand of around 700 MW, forcing the country to rely on costly electricity imports to bridge the gap.",
+   "However, Botswana possesses exceptional renewable energy potential, ranking among the world’s top locations for solar irradiation, exceeding 3,000 kWh/m² per year. This provides a strong foundation for both utility-scale and household solar energy projects.",
+   "Diversifying the energy mix toward renewables not only enhances energy security and affordability but also supports Botswana’s commitments under the Paris Agreement, while opening opportunities to access green and climate-aligned financing for sustainable development.",
+   "Upgrading Botswana’s transmission and distribution infrastructure is essential to strengthen power system reliability, support industrial expansion, and enhance participation in regional energy trade.",
+   "Current grid constraints create transmission bottlenecks that limit the stability of electricity supply and hinder the integration of large-scale renewable projects into the national grid.",
+   "To overcome these challenges, modernising transmission lines, substations, and control systems is crucial for improving domestic reliability and ensuring efficient power delivery.",
+   "Strengthened grid capacity will also enable Botswana to export surplus renewable energy through the Southern African Power Pool (SAPP), transforming the country from a net importer to a potential regional power supplier while reducing dependence on electricity imports from South Africa."
+  ],
+  "split": 4
+ },
+ "financial-services": {
+  "paras": [
+   "Botswana’s identification ecosystem presents a strong foundation for modernisation, with three established ID systems that can be further integrated to enhance efficiency and citizen experience.",
+   "While these systems currently operate independently, each with distinct identification numbers, expiry dates, and update processes, their existence provides a valuable base for building a unified and interoperable national ID framework.",
+   "By aligning and linking these systems, Botswana can significantly streamline service delivery, improve data accuracy, and make access to government and financial services faster and more convenient.",
+   "This integration would also strengthen digital governance, reduce administrative costs, and enhance national planning and security capabilities. With strategic investment and coordination, Botswana is well-positioned to transition towards a modern, inclusive digital ID ecosystem that supports innovation, accountability, and citizen empowerment.",
+   "Botswana’s financial system is steadily modernising, supported by expanding mobile money usage, growing fintech activity, and increasing adoption of digital services across banks. However, the economy remains relatively cash-heavy, partly because digital payment transaction costs remain high, especially for low-value transfers. Botswana currently ranks 10th in the SADC region for interbank transfer affordability, highlighting a clear opportunity to make digital payments more attractive and accessible for all.",
+   "These costs particularly affect low-income users, informal traders, and small enterprises, for whom affordability and convenience are essential. Enhancing interoperability across banks, mobile money providers, and fintech platforms presents a significant opportunity to reduce reliance on cash and strengthen digital financial inclusion.",
+   "Despite these challenges, Botswana is well-positioned to evolve into an inclusive, efficient, and cash-lean digital economy. Under the BETP, targeted reforms aim to support the development of more affordable, interoperable payment systems that significantly lower the cost of transacting and make digital payments viable for everyday use. These efforts will unlock a more vibrant digital marketplace and strengthen trust in Botswana’s financial infrastructure, creating a payments ecosystem that is convenient, transparent, and accessible to all.",
+   "Botswana’s public service delivery system is on a modernisation journey, with many services still operating through manual, paper-based, and siloed processes. These limitations — including fragmented systems, long queues at service centres, and slow turnaround times for services such as passports, Omang IDs, and driver’s licences, highlight the need for a more integrated and citizen-friendly approach to delivery.",
+   "Today, Botswana is at a critical turning point in its transition toward a more coordinated and digitally-enabled government. Building on lessons from the past, the country is strengthening the foundations needed for effective e-government, where services are streamlined, information flows seamlessly across ministries, and citizens experience faster, more consistent outcomes.",
+   "With continued focus on digitalisation, improved workflow management, and stronger inter-agency coordination, Botswana has significant potential to reduce bottlenecks, enhance transparency, and improve public trust in government operations. These efforts will enable a future where public services are more efficient, reliable, and accessible, fully supporting the broader ambitions of the BETP and the national transformation agenda."
+  ],
+  "split": 4
+ },
+ "healthcare": {
+  "paras": [
+   "Botswana’s health system remains heavily hospital-centric, leading to overcrowding and inefficiencies due to the underutilisation of Primary Health Care (PHC) centres.",
+   "Over-referral to hospitals drives up per-visit costs and strains tertiary facilities, while preventive and community-based care remain underfunded receiving only 36% of the health budget.",
+   "The outsourcing of specialist services abroad further inflates costs and delays domestic capacity development.",
+   "Strengthening Primary Healthcare (PHC) networks, expanding preventive programmes, and enhancing local specialist capabilities are critical to improving cost-efficiency, service accessibility, and long-term health outcomes.",
+   "The Central Medical Stores (CMS) continues to face persistent challenges in stock management, resulting in shortages, wastage, and procurement delays.",
+   "Reliance on outdated quantification methods and the absence of a real-time Logistics Management Information System (LMIS) compromise the continuity of care. At the same time, health financing is overly dependent on government revenue, about 80% of total funding, creating fiscal vulnerability.",
+   "With over BWP 1 billion in arrears to private providers and 63% of the health budget directed toward hospitals under an input-based model, efficiency and equity are undermined.",
+   "Introducing performance-based budgeting, digitised supply chains, and diversified funding sources will help ensure more sustainable and responsive health financing.",
+   "Governance and regulatory gaps continue to weaken the effectiveness of Botswana’s healthcare delivery.",
+   "The absence of national reference tariffs has led to inequitable pricing across public and private sectors, with public resources often subsidising private patients. Regulatory capacity remains limited, as evidenced by Botswana Medicines Regulatory Authority (BOMRA)’s World Health Organisation (WHO) Level 1 maturity rating, well below the Level 3 standard required for effective oversight. Fragmented insurance coverage, concentrated among formal sector employees, further limits access and equity.",
+   "These weaknesses contribute to persistently poor health outcomes, including high infant mortality (28.2 per 1,000 births vs. 11.5 Upper Middle Income Country (UMIC) average) and a sustained HIV burden affecting over 329,000 adults. Strengthening regulation, improving public–private coordination, and expanding inclusive health insurance coverage are essential to achieving a more equitable and resilient health system."
+  ],
+  "split": 4
+ },
+ "education": {
+  "paras": [
+   "Botswana faces an urgent youth unemployment crisis, with the Youth NEET (Not in Employment, Education, or Training) rate having climbed to a critically high 41.3%. Furthermore, 38.5% of young people aged 15–24 unemployed, more than double the 16.9% average for upper-middle-income countries.",
+   "Over 60% of the unemployed are between the ages of 15 and 34, signaling a deep disconnect between education outcomes and labour market demands. The education system is not adequately preparing youth with the 21st-century skills required for employability and innovation, such as problem-solving, digital literacy, and entrepreneurship.",
+   "Without urgent reform, this growing skills gap will continue to limit productivity, slow economic diversification, and constrain Botswana’s ability to compete in a knowledge-based global economy.",
+   "The country’s limited progression to tertiary and vocational education remains a key barrier to building a skilled workforce.",
+   "Botswana’s tertiary Gross Enrolment Ratio (GER) stands at just 21.8%, far below the upper-middle-income country average of 57.6%.",
+   "Technical and Vocational Education and Training (TVET) also remains underdeveloped and undervalued, with youth participation at only 42% compared to the national goal of 60%.",
+   "Critically, only about 25% of students transition from upper secondary to tertiary education, leaving the majority without access to advanced learning or employable skills. Expanding access to quality higher and vocational training is essential to unlock Botswana’s human capital potential and drive inclusive economic transformation.",
+   "Botswana’s education system suffers from deep-rooted inefficiencies in data management, governance, and curriculum adaptability.",
+   "The system underperforms relative to its income peers. A lack of a robust Education Management Information System (EMIS) hampers evidence-based policy-making and efficient resource allocation.",
+   "Meanwhile, the highly centralised curriculum structure and slow pace of reform prevent timely adaptation to emerging technologies and evolving industry needs.",
+   "Modernising data systems, decentralising curriculum development, and accelerating policy implementation are critical to building a more agile, competitive, and future-ready education system."
+  ],
+  "split": null
+ },
+ "social-protection": {
+  "paras": [
+   "Despite Botswana’s substantial investment in social protection, fragmentation across programmes has left significant gaps in coverage.",
+   "While 79% of the poor benefit from at least one social protection programme, 21% remain unserved, indicating that nearly one in five vulnerable Batswana falls through the cracks.",
+   "UNICEF’s National Multiple Overlapping Deprivation Analysis (N-MODA) analysis further highlights that 49% of children are multidimensionally poor, facing overlapping deprivations in areas such as health, education, and housing.",
+   "Weak coordination and inconsistent targeting mechanisms lead to inefficiencies where some beneficiaries receive overlapping benefits while others receive none, undermining the system’s overall impact.",
+   "Rising programme costs are placing mounting fiscal pressure on government budgets.",
+   "Botswana currently operates around 37 social protection programmes across various ministries, with expenditure rising from BWP 8 billion in 2020/21 to BWP 9.5 billion in 2022/23; a 15% increase over just two years. This growth outpaces economic expansion and heightens concern over sustainability, especially given Botswana’s heavy reliance on diamond revenues, which are showing signs of decline.",
+   "Without reform, the system risks becoming fiscally unsustainable. Transitioning towards contributory social security schemes and stronger private-sector partnerships is essential to ensure long-term financial resilience.",
+   "Botswana’s generous welfare tradition, while rooted in social equity, has unintentionally fostered dependency and weakened incentives for self-reliance.",
+   "Some programmes have become attractive even to non-poor individuals, reflecting weak targeting and creating fiscal inefficiencies. Long-term reliance on social assistance, without clear pathways to employment or entrepreneurship, limits beneficiaries’ potential to transition out of poverty.",
+   "The World Bank recommends that Botswana link welfare support more directly with human development and livelihood interventions such as skills training, microenterprise support, and job placement to help citizens graduate from dependency toward sustainable, productive participation in the economy."
+  ],
+  "split": null
+ },
+ "tourism": {
+  "paras": [
+   "Botswana has a tremendous opportunity to elevate its urban tourism offering by developing world-class, integrated infrastructure that combines hospitality, culture, retail, and event facilities.",
+   "Currently, cities like Gaborone have untapped potential to become vibrant urban destinations that attract business travelers, cultural tourists, and conference attendees.",
+   "By creating flagship mixed-use developments, the country can significantly enhance visitor experiences, extend the length of stays, and increase spending.",
+   "These developments would also generate sustainable employment across multiple sectors, including hospitality, event management, security, retail, and maintenance, while showcasing Botswana as a modern, dynamic destination that complements its iconic wildlife and natural attractions.",
+   "Botswana’s geographic position in Southern Africa offers a unique competitive advantage to capture high-value tourism currently directed to neighboring countries such as Namibia, South Africa, and Zambia.",
+   "By strategically expanding into business tourism, wellness travel, and destination events, the country can attract a broader mix of high-spending visitors and position itself as a premium luxury and conference destination.",
+   "This approach not only increases tourism revenue but also stimulates local economic activity, strengthens community enterprises, and supports the growth of small and medium-sized businesses in hospitality, transport, and leisure services.",
+   "Leveraging this advantage can enhance Botswana’s international profile, elevate its brand as a world-class destination, and create lasting opportunities for inclusive economic growth.",
+   "Tourism presents an exciting avenue for Botswana to diversify its economy and reduce reliance on a single resource sector, while building long-term resilience and sustainability.",
+   "Regenerative luxury tourism can generate significant additional revenue, attract foreign direct investment, and create extensive employment opportunities across hospitality, local supply chains, and community enterprises.",
+   "By emphasising wellness, sustainability, and cultural heritage in tourism experiences, Botswana can strengthen its global appeal, encourage repeat visitation, and support inclusive economic growth in urban and rural areas alike.",
+   "This approach not only enhances the country’s economic stability but also demonstrates its capacity for innovation, forward-thinking development, and responsible tourism that benefits both people and the environment."
+  ],
+  "split": null
+ },
+ "manufacturing": {
+  "paras": [
+   "Botswana’s economy remains heavily concentrated in diamond exports, with more than 80% of total export value derived from a single commodity.",
+   "This structural dependence exposes the country to global price shocks and cyclical volatility, while constraining opportunities for domestic value creation and economic diversification.",
+   "Expanding the manufacturing base, particularly in minerals processing, steel production, and value-added industrial goods, presents a viable path toward a more balanced and resilient growth model.",
+   "By transforming raw materials into finished or intermediate products, Botswana can capture a greater share of export earnings, reduce vulnerability to external fluctuations, and stimulate industrial job creation.",
+   "This transition would also deepen backward linkages across supply chains, catalysing local enterprise participation, technology transfer, and skills development that collectively strengthen the industrial ecosystem.",
+   "Botswana’s growing infrastructure needs and its strategic position at the heart of Southern Africa provide a powerful platform for industrial expansion.",
+   "In 2023 alone, the country imported over USD 114.9 million in iron and steel and USD 344 million in electrical and electronic equipment, clear indicators of consistent domestic demand that could be met by competitive local manufacturing.",
+   "By building local production capacity in these sectors, Botswana can reduce its import dependency while fostering industrial self-reliance and regional trade integration.",
+   "Leveraging preferential access through trade agreements such as SADC and SACU, the country can position itself as a manufacturing hub for the region, supplying high-quality, locally produced goods to neighbouring markets. In doing so, Botswana not only shortens supply chains and lowers input costs but also strengthens its appeal to investors seeking a stable, well-connected base for Southern African operations.",
+   "Manufacturing is globally recognised as a key driver of inclusive and broad-based development, generating stronger employment multipliers than most other sectors.",
+   "In Botswana, each direct manufacturing job has the potential to create more than two additional jobs in supporting industries such as logistics, maintenance, and services, amplifying the impact across communities.",
+   "With the right industrial policies and targeted investment in skills, infrastructure, and innovation, Botswana can unlock this multiplier effect to foster greater entrepreneurship and human capital development.",
+   "At the same time, the country’s abundant renewable energy potential, particularly its more than 3,200 hours of sunshine per year, enables it to pioneer a model of green industrialisation. By producing low-carbon goods for both regional and global markets, Botswana can combine competitiveness with environmental responsibility, aligning industrial growth with the principles of the Gaborone Declaration for Sustainability and ensuring that the country’s transformation is both inclusive and enduring."
+  ],
+  "split": null
+ },
+ "infrastructure": {
+  "paras": [
+   "Botswana has significant potential to strengthen its connectivity and boost export growth through strategic investments in air transport infrastructure.",
+   "While the current network includes limited long-haul and scheduled domestic routes, expanding these services presents a clear opportunity to open new markets and enhance regional integration.",
+   "Air Botswana, the national carrier, already provides a foundation for connectivity, and can play a pivotal role in developing new international routes as its operations are modernised and partnerships are deepened.",
+   "With a score of 2.35 for air transport infrastructure in the World Economic Forum’s 2024 Travel and Tourism Index, compared to the regional average of 2.57, Botswana is well-positioned to make targeted improvements that could unlock tourism, trade, and logistics opportunities, strengthening its role as a competitive gateway within Southern Africa.",
+   "Botswana’s strong internal connectivity, reflected in its 79% rural access index, provides a solid foundation for efficient transport and trade. However, closer coordination between road and rail networks offers a major opportunity to enhance logistical efficiency and strengthen the country’s competitiveness as a regional logistics hub. Improved integration of these transport modes would enable smoother cargo transfers, increase freight volumes, and boost revenue from cross-border trade. By aligning road and rail infrastructure planning, Botswana can unlock greater value from its existing assets, reduce transportation costs, and position itself as a key transit corridor within Southern Africa.",
+   "Botswana faces growing challenges in meeting domestic water demand, with projections indicating that the country could become highly water-stressed by 2040.",
+   "The current local supply is already insufficient to support rising consumption needs, placing pressure on key water-intensive and nature-based sectors such as agriculture, mining, energy, and tourism.",
+   "However, this challenge also presents an opportunity to accelerate investment in sustainable water management solutions, including recycling, desalination, cross-border water transfer schemes, and the adoption of efficient irrigation and industrial technologies. Strengthening water infrastructure and governance will be essential to ensure long-term resilience, safeguard livelihoods, and support continued economic growth across these critical sectors."
+  ],
+  "split": null
+ },
+ "mining": {
+  "paras": [
+   "Botswana is endowed with minerals that are going to drive the future of the new energy race. New energy materials have long-term prospects, with demand for copper, lithium, cobalt, and nickel expected to surge by 2035. Concentration risks highlight opportunities for Botswana to invest in beneficiation and secure global market influence.",
+   "Maximising local spend within the mining sector is essential to the development of the mining sector in Botswana. Expanding beyond diamond cutting and polishing into copper refining, coal-based chemicals, and semi-precious stones will strengthen industrial linkages.",
+   "Maximising employment creation across mining value chains requires expanding both diamond and non-diamond beneficiation activities.",
+   "Scaling industries such as cutting and polishing, copper refining, coal-based chemicals, and semi-precious stone processing could generate over 15,000 direct jobs.",
+   "Given Botswana’s high youth unemployment rate of over 40%, prioritising labor-intensive, mining-linked industries offers a powerful avenue to create sustainable jobs while promoting apprenticeships and skills transfer.",
+   "Additionally, growth in mining-related SMEs, spanning logistics, supply, and services can catalyse thousands of indirect employment opportunities, enhancing overall economic resilience and broad-based participation in the sector."
+  ],
+  "split": null
+ },
+ "agriculture": {
+  "paras": [
+   "Since 2019, agriculture has consistently contributed an average of 8.1% to total national employment in Botswana. In 2022, it held the position as the third-largest employment sector, highlighting its ongoing importance to livelihoods, particularly in rural areas. Despite its relatively small contribution to GDP (under 2%), agriculture remains a critical source of employment and income security, especially for vulnerable populations.",
+   "Botswana’s domestic food production remains insufficient to meet local demand, resulting in heavy reliance on imports from South Africa, which supply about 80% of the country’s food needs. Out of 49.4% who indicated challenges in accessing basic food items, 20.2% experience hunger, at times going days without food and 29.2% are compelled to compromise on both the quality and quantity of their diets due to financial limitations."
+  ],
+  "split": null
+ }
+}

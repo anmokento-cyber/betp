@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All projects | BETP</title>
+  <meta name="description" content="Browse the BETP projects and initiatives by sector." />
+  <meta name="theme-color" content="#0B2545" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="subpage">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__links"><a class="tb-ic" href="mailto:betpsecretariat@gov.bw"><span>betpsecretariat@gov.bw</span></a><a class="tb-ic" href="tel:+2673950387"><span>(+267) 395 0387</span></a><a class="fb-link" href="https://www.facebook.com/share/1EkquEVNN4/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="BETP on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.2v3.3h2.7V22h3.6z"/></svg></a></div>
+    </div>
+  </div>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="../index.html" class="brand" aria-label="BETP home"><span class="brand__mark">BETP</span><span class="brand__text">Botswana Economic<br />Transformation Programme</span></a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <div class="nav__dd"><button type="button" class="nav__dd-btn" aria-expanded="false" aria-haspopup="true">About</button>
+          <div class="nav__menu">
+            <a href="../about.html">Our True North</a>
+            <a href="../year-one.html">Year One</a>
+            <a href="../engage.html">Engage</a>
+          </div></div>
+        <a href="../sectors/index.html">Sectors</a>
+        <a href="../projects/index.html" class="is-current">Projects</a>
+        <div class="nav__dd"><button type="button" class="nav__dd-btn" aria-expanded="false" aria-haspopup="true">Media</button>
+          <div class="nav__menu">
+            <a href="../index.html#news">News</a>
+            <a href="../engage.html">The BETP Conversations</a>
+            <a href="../engage.html">PUO outreach</a>
+            <a href="#contact">Media enquiries</a>
+          </div></div>
+        <div class="nav__dd"><button type="button" class="nav__dd-btn" aria-expanded="false" aria-haspopup="true">Resources</button>
+          <div class="nav__menu">
+            <a href="../mid-year-review.html">Mid-Year Review 2026</a>
+            <a href="../faq.html">FAQs</a>
+            <a href="../financier-form.html">Financier Information Form</a>
+          </div></div>
+        <a href="../financier-form.html" class="btn btn--gold btn--sm">Invest with us</a>
+      </nav>
+      <div class="hsearch" id="hsearch" role="search">
+        <input type="search" class="hsearch__input" id="searchInput" placeholder="Search the website" aria-label="Search the website" autocomplete="off" />
+        <button type="button" class="search-btn" id="searchBtn" aria-label="Search the website" aria-expanded="false" title="Search (press /)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><g class="si-search"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g><g class="si-close"><path d="M6 6l12 12M18 6 6 18"/></g></svg></button>
+        <div class="hs-results" id="searchResults" hidden></div>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="phero phero--economic" style="background-image:url('../images/gaborone-night.jpg');background-position:center 40%;">
+      <div class="phero__shade"></div>
+      <div class="container phero__inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><span aria-current="page">Projects</span></nav>
+        <span class="eyebrow">Investment opportunities</span>
+        <h1>BETP projects.</h1>
+        <p class="lead">26 projects, reforms and initiatives profiled so far, from a pipeline of 186 across nine sectors. More are added as details are confirmed.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="chips" id="pfilter"><button class="chip is-active" data-sector="all">All sectors</button><button class="chip" data-sector="tourism">Tourism</button><button class="chip" data-sector="agriculture">Agriculture</button><button class="chip" data-sector="manufacturing">Manufacturing</button><button class="chip" data-sector="financial-services">Financial Services and Digitalisation</button><button class="chip" data-sector="energy">Energy</button><button class="chip" data-sector="mining">Mining</button><button class="chip" data-sector="infrastructure">Infrastructure</button><button class="chip" data-sector="healthcare">Healthcare</button><button class="chip" data-sector="education">Education</button><button class="chip" data-sector="social-protection">Social Protection</button></div>
+        <div class="pcards" id="pgrid">
+        <a class="pcard" href="xinii-resort.html" data-sector="tourism">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Xinii Resort</h3>
+          <p>A 26-unit eco-safari lodge and wellness retreat.</p>
+          <span class="pcard__meta">Tourism &middot; Mababe</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="dam-tourism-pipeline.html" data-sector="tourism">
+          <span class="badge badge--pipeline">Unlocking</span>
+          <h3>Shashe, Thune and Letsibogo Dams Tourism Pipeline</h3>
+          <p>A pipeline of tourism developments around three dams, valued at up to P1 billion.</p>
+          <span class="pcard__meta">Tourism &middot; North East and Central regions</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="chilli-export.html" data-sector="agriculture">
+          <span class="badge badge--progress">In progress</span>
+          <h3>First BETP Chilli Export Consignment</h3>
+          <p>The first BETP project export consignment, scheduled for January 2027.</p>
+          <span class="pcard__meta">Agriculture &middot; Francistown and Gaborone</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="hemp-industry.html" data-sector="agriculture">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Hemp Industry Development</h3>
+          <p>Three private sector projects hold provisional licences to build a hemp industry.</p>
+          <span class="pcard__meta">Agriculture &middot; Botswana</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="pandamatenga-hub.html" data-sector="agriculture">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Pandamatenga SEZ and Agro-industrial Hub</h3>
+          <p>A grain dryer and agro-processing hub in Botswana&#x27;s main grain-growing area.</p>
+          <span class="pcard__meta">Agriculture &middot; Pandamatenga, Chobe region</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="sskia-sez-east.html" data-sector="manufacturing">
+          <span class="badge badge--progress">In progress</span>
+          <h3>SSKIA Special Economic Zone (East)</h3>
+          <p>Serviced land and advanced factory units, with 82 land titles unlocked after a seven-year delay.</p>
+          <span class="pcard__meta">Manufacturing &middot; Sir Seretse Khama International Airport, Gaborone</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="dairy-processing-hub.html" data-sector="manufacturing">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Botswana Dairy Processing Hub</h3>
+          <p>A dairy processing hub for import substitution, led by Mikel Investments.</p>
+          <span class="pcard__meta">Manufacturing &middot; Selebi-Phikwe</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="battery-metals-refinery.html" data-sector="manufacturing">
+          <span class="badge badge--pipeline">Pipeline</span>
+          <h3>Battery Metals Refinery</h3>
+          <p>A flagship manufacturing opportunity in the BETP pipeline.</p>
+          <span class="pcard__meta">Manufacturing &middot; To be confirmed</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="iv-fluids-manufacturing.html" data-sector="manufacturing">
+          <span class="badge badge--pipeline">Pipeline</span>
+          <h3>IV Fluids Manufacturing</h3>
+          <p>Local manufacture of intravenous fluids for the health system.</p>
+          <span class="pcard__meta">Manufacturing &middot; To be confirmed</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="clean-mobility-assembly.html" data-sector="manufacturing">
+          <span class="badge badge--pipeline">Pipeline</span>
+          <h3>Clean Mobility Vehicle Assembly</h3>
+          <p>Assembly of clean mobility vehicles in Botswana.</p>
+          <span class="pcard__meta">Manufacturing &middot; To be confirmed</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="extended-clearing-window.html" data-sector="financial-services">
+          <span class="badge badge--delivered">Delivered</span>
+          <h3>Extended 5PM Clearing Window</h3>
+          <p>Bank transfers now clear up to 5PM instead of 3PM. P66.9 billion has moved through the window.</p>
+          <span class="pcard__meta">Financial Services and Digitalisation &middot; National</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="basic-bank-account.html" data-sector="financial-services">
+          <span class="badge badge--delivered">Delivered</span>
+          <h3>P50 Basic Bank Account</h3>
+          <p>A basic bank account for P50, with zero maintenance fees, across 10 commercial banks.</p>
+          <span class="pcard__meta">Financial Services and Digitalisation &middot; National</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="simplified-kyc.html" data-sector="financial-services">
+          <span class="badge badge--delivered">Delivered</span>
+          <h3>Simplified KYC</h3>
+          <p>An Omang is all you need to open a bank account.</p>
+          <span class="pcard__meta">Financial Services and Digitalisation &middot; National</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="digital-payments.html" data-sector="financial-services">
+          <span class="badge badge--delivered">Delivered</span>
+          <h3>Digital Payments and Mobile Money</h3>
+          <p>Higher mobile money limits and easier merchant onboarding for small businesses.</p>
+          <span class="pcard__meta">Financial Services and Digitalisation &middot; National</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="regulatory-sandbox.html" data-sector="financial-services">
+          <span class="badge badge--delivered">Operating</span>
+          <h3>Bank of Botswana Regulatory Sandbox</h3>
+          <p>A regulatory sandbox for fintech, which received 50 applications in its first intake.</p>
+          <span class="pcard__meta">Financial Services and Digitalisation &middot; National</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="nucarbon-pyrolysis.html" data-sector="energy">
+          <span class="badge badge--progress">In progress</span>
+          <h3>NuCarbon Containerised Pyrolysis Project</h3>
+          <p>Converting biomass, plastic and rubber waste into biochar, bio-oil and synthesis gas.</p>
+          <span class="pcard__meta">Energy &middot; To be confirmed</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="glen-valley-wastewater.html" data-sector="infrastructure">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Glen Valley Wastewater Plant Redevelopment</h3>
+          <p>Redevelopment of the Glen Valley wastewater plant.</p>
+          <span class="pcard__meta">Infrastructure &middot; Glen Valley, Gaborone</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="railways-rehabilitation.html" data-sector="infrastructure">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Botswana Railways Main Line Rehabilitation</h3>
+          <p>Rehabilitation of the Botswana Railways main line.</p>
+          <span class="pcard__meta">Infrastructure &middot; National rail network</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="maun-airport-expansion.html" data-sector="infrastructure">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Maun Airport Expansion</h3>
+          <p>Expansion of Maun Airport, the gateway to the Okavango Delta.</p>
+          <span class="pcard__meta">Infrastructure &middot; Maun</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="temco-hospital.html" data-sector="healthcare">
+          <span class="badge badge--progress">In progress</span>
+          <h3>TEMCO Hospital</h3>
+          <p>A specialist hospital project reported to be showing early momentum.</p>
+          <span class="pcard__meta">Healthcare &middot; To be confirmed</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="nuclear-medicine-centre.html" data-sector="healthcare">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Centre for Nuclear Medicine and Theragnostics</h3>
+          <p>A specialist centre for nuclear medicine and theragnostics.</p>
+          <span class="pcard__meta">Healthcare &middot; To be confirmed</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="health-facility-assessment.html" data-sector="healthcare">
+          <span class="badge badge--delivered">Delivered</span>
+          <h3>Health Infrastructure Assessment</h3>
+          <p>33 health facilities assessed to determine refurbishment needs and costing.</p>
+          <span class="pcard__meta">Healthcare &middot; National</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="boitekanelo-college.html" data-sector="education">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Boitekanelo College</h3>
+          <p>A tertiary education project whose land issues were resolved through the Land Labs.</p>
+          <span class="pcard__meta">Education &middot; To be confirmed</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="alx-ai-training.html" data-sector="education">
+          <span class="badge badge--progress">In progress</span>
+          <h3>AI and Digital Literacy Training with ALX</h3>
+          <p>12,000 people to receive AI and digital literacy training over five years.</p>
+          <span class="pcard__meta">Education &middot; National</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="integrated-beneficiary-registry.html" data-sector="social-protection">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Integrated Beneficiary Registry</h3>
+          <p>One beneficiary record per citizen, linked to your Omang.</p>
+          <span class="pcard__meta">Social Protection &middot; National</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        <a class="pcard" href="khoe-na-empowerment.html" data-sector="social-protection">
+          <span class="badge badge--progress">In progress</span>
+          <h3>Khoe-Na Empowerment Programme</h3>
+          <p>Restoring economic rights and dignity for the Khoe-Na Community.</p>
+          <span class="pcard__meta">Social Protection &middot; 31 districts</span>
+          <span class="link-arrow">View project</span>
+        </a>
+        </div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="container cta-band__inner">
+        <div><h2>Interested in investing or partnering?</h2><p>Talk to the BETP Secretariat about project pipelines, due diligence and how to take part.</p></div>
+        <div class="cta-band__btns"><a class="btn btn--gold" href="../financier-form.html">Financier information form</a><a class="btn btn--ghost" href="mailto:betpsecretariat@gov.bw?subject=BETP project pipeline request">Email the Secretariat</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="../index.html" class="brand brand--light"><span class="brand__mark">BETP</span><span class="brand__text">Botswana Economic<br />Transformation Programme</span></a>
+        <p class="footer__about">Translating national priorities into executable, high-impact investments for a diversified, resilient and prosperous Botswana.</p>
+        <a class="footer__fb" href="https://www.facebook.com/share/1EkquEVNN4/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="BETP on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.2v3.3h2.7V22h3.6z"/></svg><span>Follow us on Facebook</span></a>
+      </div>
+      <div class="footer__hours"><h4>Opening Hours</h4>
+        <dl><div><dt>Monday to Friday</dt><dd>08:00 - 17:00</dd></div>
+        <div><dt>Weekend and Public holidays</dt><dd>Closed</dd></div></dl>
+      </div>
+      <div class="footer__quick"><h4>Quick Links</h4>
+        <a href="../about.html">About</a>
+        <a href="../sectors/index.html">Sectors</a>
+        <a href="../projects/index.html">Projects</a>
+        <a href="../faq.html">FAQs</a>
+        <a href="../financier-form.html">Financier Information Form</a>
+      </div>
+      <div class="footer__contactcol">
+        <div class="footer__head"><h4>Contact Us</h4><button type="button" class="btn btn--gold btn--sm" data-open-contact>Send a message</button></div>
+        <ul class="footer__contact">
+          <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Ministry of Finance, Government Enclave, Gaborone, Botswana</span></li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+2673950387">(+267) 395 0387</a></li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6.5L21 7"/></svg><a href="mailto:betpsecretariat@gov.bw">betpsecretariat@gov.bw</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom"><div class="container footer__bottom-inner">
+      <span>&copy; <span id="year"></span> Botswana Economic Transformation Programme. All rights reserved.</span>
+      <a href="#top" class="to-top">Back to top &uarr;</a>
+      <span class="footer__credit">Developed by - Nchidzi Anthony Mokento</span>
+    </div></div>
+  </footer>
+  <script src="../js/search-index.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/site.js"></script>
+  <script src="../js/tony.js"></script>
+  <script src="../js/page.js"></script>
+</body>
+</html>
